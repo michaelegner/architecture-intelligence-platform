@@ -26,7 +26,8 @@ Model-validation experiments live in [`evaluation/`](evaluation/): the
 [EventCatalog semantic mapping experiment](evaluation/eventcatalog-semantic-mapping-experiment.md)
 and its [result](evaluation/eventcatalog-semantic-mapping-result.md). The pre-v0.9
 [team-scoped contract change experiment](evaluation/team-scoped-contract-change-experiment.md) is
-also there.
+also there. The [v0.9 customer-problem framing](evaluation/v09-customer-problem-framing.md) is
+there too.
 
 See [`docs/architecture.md`](../architecture.md#architecture-principles) and
 [`docs/adr/`](../adr/) for how these design decisions map onto the system as it exists today, and
